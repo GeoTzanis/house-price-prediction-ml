@@ -23,6 +23,7 @@ The **California Housing** dataset from scikit-learn, based on the 1990 US censu
 - A linear model cannot capture more complex patterns in the data.
 
 
-![Actual vs Predicted](plot.png)
+<img width="641" height="483" alt="image" src="https://github.com/user-attachments/assets/3133be63-f11d-45c2-a551-d276ffb278dc" />
+
 
 The model follows the general trend but tends to underestimate expensive houses. The vertical line at 5.0 comes from the dataset's price cap.
